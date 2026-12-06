@@ -20,6 +20,8 @@ Inspired by the awesome-list community.
 - [Postman](https://www.postman.com) – API development and testing platform.
 - [JSON Formatter](https://jsonformatter.org) – Format and validate JSON data.
 
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) – Self-hosted website availability and response-time monitoring with certificate and domain expiry warnings.
+
 ## Laravel & PHP Resources
 
 - [Awesome Laravel](https://github.com/chiraggude/awesome-laravel) – Curated list of Laravel packages, tutorials, and resources.
