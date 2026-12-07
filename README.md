@@ -12,6 +12,7 @@ Inspired by the awesome-list community.
 - [Remove.bg](https://www.remove.bg) – Automatically remove image backgrounds.
 - [ILovePDF](https://www.ilovepdf.com) – PDF editing and conversion tools.
 - [Christmas Widget](https://aionetools.com/tools/holiday/christmas-countdown) - Christmas countdown widget for website
+- [Device Tool Shed](https://devicetoolshed.com/) – Free browser checks for cameras, microphones, speakers, keyboards, displays, and game controllers.
 
 ## Developer & Web Tools
 
