@@ -9,6 +9,7 @@ Inspired by the awesome-list community.
 - [AIOneTools](https://aionetools.com) – Collection of free online tools for text processing, calculators, converters, and simple generators.
 - [TinyWow](https://tinywow.com) – Free PDF, image, writing, and file tools.
 - [Designs.ai](https://designs.ai) – AI-powered tools for logos, videos, banners, and content creation.
+- [LobbyClip](https://www.lobbyclip.com/) – Turn two photos into Hotel Lobby-style duo videos for friends, couples or pets; paid generation with a limited trial.
 - [Remove.bg](https://www.remove.bg) – Automatically remove image backgrounds.
 - [ILovePDF](https://www.ilovepdf.com) – PDF editing and conversion tools.
 - [Christmas Widget](https://aionetools.com/tools/holiday/christmas-countdown) - Christmas countdown widget for website
